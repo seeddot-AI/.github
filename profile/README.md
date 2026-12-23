@@ -16,4 +16,4 @@ Give an MCP client read-only access and ask it to describe the screen. When you�
 
 You can stop the session from the console at any time. OCR runs on your Mac. Your MCP client may send screenshots to its model provider.
 
-[Connect an MCP client](https://github.com/seeddot-AI/phone-use/tree/main/plugins/mcp-server) · [Build a plugin](https://github.com/seeddot-AI/phone-use/blob/main/docs/plugins.md) · [Report a device issue](https://github.com/seeddot-AI/phone-use/issues/new/choose)
+[Connect an MCP client](https://github.com/seeddot-AI/phone-use/tree/main/plugins/mcp-server) · [Build a plugin](https://github.com/seeddot-AI/phone-use/blob/main/docs/plugins.md) · [Browse issues](https://github.com/seeddot-AI/phone-use/issues) · [Report a device issue](https://github.com/seeddot-AI/phone-use/issues/new/choose)
