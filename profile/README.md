@@ -4,6 +4,8 @@ We build hardware and software for everyday tasks, from recording a voice note o
 
 ## [phone-use](https://github.com/seeddot-AI/phone-use) · AI KVM Console
 
+https://github.com/user-attachments/assets/c8503295-18eb-40da-b958-7de4c2e9080e
+
 **Use your Mac’s keyboard and mouse on an iPhone or Pixel.** Connect a compatible USB KVM adapter, mirror the phone’s display, and open AI KVM Console. You can see each action on the phone without installing anything on it.
 
 **[Download for Apple silicon](https://github.com/seeddot-AI/phone-use/releases/latest)** · [Check your hardware](https://github.com/seeddot-AI/phone-use/blob/main/docs/architecture.md#hardware-boundary) · [Setup guide](https://github.com/seeddot-AI/phone-use#get-started)
